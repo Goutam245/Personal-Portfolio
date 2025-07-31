@@ -7,12 +7,14 @@ node_modules/
 .next/
 out/
 build/
-.env*
 package-lock.json
 yarn.lock
 *.log
 .DS_Store
 Thumbs.db
-.vscode/
 .cache/
 README.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
